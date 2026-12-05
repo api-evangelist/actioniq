@@ -1,0 +1,68 @@
+generated: '2026-08-13'
+method: searched
+source: >-
+  https://www.uniphore.com/actioniq/ (HTTP 200) and
+  https://www.uniphore.com/products/marketing-ai/cdp-agent/ (HTTP 200) — neither
+  publishes a price, a tier table, or a plan page; both route to contact-sales.
+  actioniq.com/pricing does not exist: the apex 301-redirects every path to the
+  Uniphore landing page.
+plan_count: 0
+publicly_priced: false
+name: ActionIQ Plans and Pricing
+description: >-
+  ActionIQ uses an enterprise-tier, custom pricing model based on platform fees
+  plus usage. Pricing is not publicly disclosed and requires direct engagement
+  with the ActionIQ/Uniphore sales team for a custom quote. As an
+  enterprise-only platform acquired by Uniphore in December 2024, pricing is
+  tailored to organizational scale, data volumes, and feature requirements.
+specificationVersion: "0.1"
+plans:
+  - name: Enterprise
+    description: >-
+      ActionIQ's primary offering is an enterprise plan targeting large
+      organizations requiring a composable customer data platform. Pricing is
+      custom and based on data volumes, number of profiles, channels activated,
+      and feature modules selected including the Profile API, ActionIQ Tag, and
+      Triggers for real-time customer experience orchestration.
+    type: enterprise
+    pricing:
+      model: custom
+      currency: USD
+      billingPeriod: annual
+      publiclyDisclosed: false
+    features:
+      - Customer profile management
+      - Real-time Profile API access
+      - Audience segmentation and activation
+      - Campaign orchestration
+      - ActionIQ Tag for event collection
+      - ActionIQ Triggers for outbound campaigns
+      - Data warehouse integration
+      - 38+ pre-built integrations
+      - SFTP, S3, and GCS file transfer
+      - JDBC pull-based direct query
+      - REST API streaming ingestion
+      - Adobe Target integration
+      - Moveable Ink integration
+      - Braze integration
+      - Enterprise security and compliance
+    contact:
+      url: https://www.uniphore.com/contact/
+notes: >-
+  ActionIQ was acquired by Uniphore in December 2024 for approximately $145
+  million. The product is now offered as Uniphore's Composable Customer Data
+  Platform (CDP Agent). Prospective customers should contact Uniphore for
+  current pricing and packaging information.
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - negotiated
+  units: []
+  plans:
+  - name: Enterprise
+    access: enterprise
+    model: negotiated
+    model_how: derived
+    units: []
+    periods: []
